@@ -1,0 +1,893 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background:#fff;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+/* -----[ Sticky background with animation ]---- */
+#sticky_bg{
+    position: sticky;
+    top: 0%;
+    z-index: -2;
+    background: url(images/bg.jpg);
+    width: 100vw;
+    height: 500px;
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+    animation: animate 30s infinite ease-in-out;
+}
+
+/* -----[ @keyframes properties for sticky background ]---- */
+
+
+@keyframes animate{
+    20%{
+        background: url(images/bg.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+    40%{
+        background: url(images/bg1.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+    60%{
+        background: url(images/bg2.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+    80%{
+        background: url(images/a5.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+    100%{
+        background: url(images/a2.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+}
+
+/* -----[ Marquee properties, the text that moving ontop of the page ]---- */
+
+
+marquee{
+    position: absolute;
+    top: 18%;
+    font-size: 25px;
+    color: lime;
+    font-weight: bolder;
+    text-shadow: 2px 2px 5px #000;
+    animation: marque 10s infinite ease-in-out;
+    width: 50%;
+    background: linear-gradient(rgba(0,0,0,0.50),rgba(0,0,0,0.50));
+}
+
+@keyframes marque {
+    20%{
+        color: magenta;
+    }
+    40%{
+        color: rgb(255, 4, 4);
+    }
+    60%{
+        color: aqua;
+    }
+    80%{
+        color: rgb(69, 246, 69);
+    }
+    100%{
+        color: orange;
+    }
+}
+    
+
+#heading{
+    position: relative;
+    top: 62%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap:wrap;
+    padding-bottom: 10px;
+    width: 90%;
+    height: auto;
+    background: linear-gradient(rgba(0,0,0,0.50),rgba(0,0,0,0.50));
+}
+
+#heading h1{
+    color: lime;
+    padding-top: 5px;
+    text-align: center;
+    font-size: 50px;
+    font-family: intro;
+    width: 80%;
+    text-shadow: 2px 2px 5px #fff;
+    animation: marque 25s infinite ease-in-out alternate-reverse;
+}
+
+#heading p{
+    text-align: justify;
+    padding-top: 10px;
+    font-size: 19px;
+    width: 90%;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#readMore a{
+    text-shadow: 2px 2px 5px #000;
+    color: lime;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+#readMore a:hover{
+    color: white;
+}
+
+
+
+#navAndLogo{
+    position: fixed;
+    top: 0%;
+    z-index: 3;
+    width: 100vw;
+    height: 80px;
+    background: linear-gradient(to right, #fff , #000);
+    /* rgb(250, 250, 255) */
+    box-shadow: 2px 3px 3px #fff, -2px -2px 2px #000;
+}
+
+#logo img{
+    margin-top: -15px;
+    width: 180px;
+    height: 120px;
+}
+
+#navBar{
+    position: absolute;
+    top: 0%;
+    left: 30%;
+}
+
+#navBar ul{
+    display: flex;
+    list-style-type: none;
+}
+
+#navBar ul li{
+    padding:45px 30px;
+}
+
+#navBar ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bolder;
+    transition: 0.3s;
+}
+
+#navBar ul li a:hover{
+    color: green;
+}
+
+#navBar ul li a#active{
+    color: green;
+}
+
+
+    /* ----[ First Section that contain everything about "About us properties"]----*/
+    /* ----[About Us properties lies here]---- */  
+
+#first_section{
+    position: relative;
+    width: 100vw;
+    padding-bottom: 15px;
+    background: #fff;
+}
+
+
+#about_container{
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+#about_container h1{
+    padding-top: 80px;
+    font-size: 30px;
+    animation: marque 25s infinite ease-in-out alternate-reverse;
+}
+
+#about_container h3{
+    color: darkgreen;
+    text-align: left;
+    padding: 0px 50px;
+    font-size: 25px;
+}
+
+
+#about_container p{
+    font-size: 20px;
+    text-align: justify;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 0px 50px;
+    margin-top: 20px;
+}
+
+#flexBoxsContainer{
+    width: 100%;
+    padding: 50px;
+    
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    flex-wrap:wrap;
+    
+}
+
+#ads{
+    width: 400px;
+    padding-bottom: 5px;
+    background: url(images/a2.jpg);
+    background-position: center;
+    background-size: cover;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin-top: 30px;
+    box-shadow: 2px 3px 3px rgb(250, 250, 255), -2px -2px 2px #000;
+}
+
+#ads #grahics, h2{
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 10px;
+    animation: marque 25s infinite ease-in-out alternate-reverse;
+}
+
+#adsGraphics{
+    color: whitesmoke;
+    background: linear-gradient(rgba(0,0,0,0.90),rgba(0,0,0,0.90));
+    padding: 20px;
+    margin:auto;
+    text-align: justify;
+    width: 90%;
+    border-radius: 20px;
+    line-height: 33px;
+}
+
+#graphics{
+    width: 400px;
+    padding-bottom: 5px;
+    background: url(images/bg2.jpg);
+    background-position: center;
+    background-size: cover;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin-top: 30px;
+    box-shadow: 3px 3px 3px rgb(250, 250, 255), -2px -2px 2px #000;
+}
+
+#getStartedBtn{
+    float: right;
+    width: 150px;
+    margin: 20px 30px 10px 0px;
+    padding: 5px;
+    cursor: pointer;
+    border: none;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 3px 3px 3px #fff, -2px -2px 2px #000;
+    transition: 0.3s;
+}
+
+#getStartedBtn:hover{
+    background: darkgreen;
+}
+
+
+#getStartedBtn a{
+    color: darkgreen;
+    font-weight: bolder;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#getStartedBtn a:hover{
+    color: #fff;
+}
+
+/* ----[ Second Section that contain everything about "About us properties"]----*/
+
+
+#second_section{
+    position: sticky;
+    top: 10%;
+    width: 100%;
+    height: auto;
+    padding-bottom: 100px;
+    background:linear-gradient(rgba(0,0,0,0.70),rgba(0,0,0,0.70)), url(images/a3.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#ourTeam{
+    position: relative;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 50px;
+    
+}
+
+#teamHeading h3{
+    padding-top: 20px;
+    text-align: center;
+    font-size: 25px;
+    animation: marque 25s infinite ease-in-out alternate-reverse;
+}
+#teamMembers{
+    position: relative;
+    margin-top: 80px;
+    width: 400px;
+    padding: 10px;
+    background: linear-gradient(rgba(255, 255, 255, 0.3),rgba(255, 255, 255, 0.3));
+    box-shadow:inset 3px 3px 5px rgb(233, 233, 233),inset -3px -3px 5px #fff;
+    border-radius: 20px;
+}
+
+#teamMemberImg1 img{
+    position: absolute;
+    top: 0%;
+    left: 30%;
+    transform: translate(50%,-50%);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    box-shadow: 3px 2px 2px #fff, -2px -2px 2px #000;
+}
+
+#teamMemberImg1 h3{
+    position: absolute;
+    top: 23%;
+    left: 25%;
+}
+#designation{
+    position: absolute;
+    top: 28%;
+    left: 25%;
+    font-size: 14px;
+}
+
+#teamMemberImg1, h3 p{
+    margin-top: 90px;
+    padding: 10px;
+    color: #fff;
+    font-weight: bolder;
+    line-height: 30px;
+    text-align: justify;
+    font-size: 17px;
+}
+
+#teamMembers2{
+    position: relative;
+    margin-top: 70px;
+    width: 400px;
+    padding: 20px;
+    background: linear-gradient(rgba(255, 255, 255, 0.3),rgba(255, 255, 255, 0.3));
+    box-shadow:inset 3px 3px 5px rgb(233, 233, 233),inset -3px -3px 5px #fff;
+    border-radius: 20px;
+}
+
+
+#teamMemberImg2 img{
+    position: absolute;
+    top: 0%;
+    left: 30%;
+    transform: translate(50%,-50%);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 2px #fff, -2px -2px 2px #000;
+}
+
+#teamMemberImg2 h3{
+    position: absolute;
+    top: 23%;
+    left: 25%;
+}
+#teamMemberImg2, h3 p{
+    margin-top: 90px;
+    color: #fff;
+    font-weight: bolder;
+    line-height: 30px;
+    text-align: justify;
+    font-size: 17px;
+}
+/*
+#teamMembers3{
+    position: relative;
+    margin-top: 80px;
+    width: 400px;
+    height: 300px;
+    padding: 10px;
+    background: linear-gradient(rgba(0,0,0,0.30),rgba(0,0,0,0.30));
+    
+}
+
+#teamMemberImg3 img{
+    position: absolute;
+    top: 0%;
+    left: 20%;
+    transform: translate(50%,-50%);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 3px 3px 3px #fff, -2px -2px 2px #000;
+}
+
+#teamMemberImg3, h3 p{
+    padding: 70px 10px;
+    color: antiquewhite;
+    line-height: 30px;
+} */
+
+
+
+/* -----------[ THIS IS THE FOOTER TAG WHERE ALL OUR CONTACT ARE STYLE ]-------- */
+
+#third_section{
+    position: relative;
+    z-index: 2;
+    height: auto;
+    width: 100vw;
+    padding-bottom: 15px;
+    background: #000;
+}
+#contact_container{
+    width: 100%;
+    height: auto;
+    background: #000;
+}
+.contact_nav_bar{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    justify-content: space-around;
+    width: 100%;
+}
+.terms{
+    width: 300px;
+    padding-top: 20px;
+    color: #fff;
+    font-size: 20px;
+}
+.terms ul{
+    list-style-type: none;
+}
+.terms ul li{
+    margin-top: 15px;
+}
+.terms ul li a{
+    color: #ababab;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+.terms ul li a:hover{
+    color: orangered;
+}
+.contact{
+    width: 300px;
+    padding-top: 20px;
+    color: #fff;
+    font-size: 20px;
+}
+.contact ul{
+    list-style-type: none;
+}
+.contact ul li{
+    margin-top: 15px;
+}
+.contact ul li a{
+    color: #ababab;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+.contact ul li a:hover{
+    color: orangered;
+}
+.social_media{
+    width: 300px;
+    padding-top: 20px;
+    padding-left: 80px;
+    color: #fff;
+    font-size: 20px;
+}
+.social_media ul{
+    list-style-type: none;
+}
+.social_media ul li{
+    margin: 15px 40px;
+}
+.social_media ul li a{
+    color: #ababab;
+    text-decoration: none;
+    font-size: 22px;
+    transition: 0.5s;
+}
+.social_media ul li a:hover{
+    color: orangered;
+}
+.social_media ul li a .fa-whatsapp{
+    color: green;
+}
+.fa-twitter{
+    color: lightskyblue;
+}
+.fa-facebook{
+    color: blue;
+}
+.fa-instagram{
+    color: red;
+}
+.back_to_top ul{
+    list-style-type: none;
+}
+.back_to_top ul li{
+    margin-top: 20px;
+}
+c{
+    text-decoration: none;
+    color: #ababab;
+    font-size: 20px;
+}
+.back_to_top ul li a:hover{
+    color: orangered;
+}
+.footer{
+    color:#ababab;
+    text-align: center;
+    font-size: 20px;
+    font-family: cambria;
+    width: 100%;
+    padding: 20px;
+}
+
+#p_close_menu{
+    display: none;
+    color: red;
+    
+}
+#btn{
+    display:none;
+    position: absolute;
+    top:50%;
+    right: 10%;
+    transform: translate(-50%,-50%);
+}
+
+#btn img{
+    width: 40px;
+    padding: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+
+/* -----[ @media properties of viewport of max-width= 1000px ]---- */
+
+
+@media all and (max-width:1000px) {
+    #navBar{
+        display: none;
+        position: relative;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        height: auto;
+        width: 100%;
+    }
+    #logo{
+        width: 100%;
+        height: 80px;
+        background:gainsboro;
+    }
+    #logo img{
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        margin-top: -15px;
+        width: 180px;
+        height: 120px;
+    }
+    
+    #navBar ul{
+        position: absolute;
+        top: 0%;
+        right: 0%;
+        width: 50%;
+        height: 100vh;
+        background: #000;
+        display: block;
+    }
+    #navBar ul li{
+        text-align: center;
+        transition: 0.5s;
+        font-size: 17px;
+    }
+    #navBar ul li a:hover{
+        color: red;
+    }
+    #navBar ul li a#active{
+        color: red;
+    }
+
+    marquee{
+        font-size: 25px;
+        width: 50%;
+        background: linear-gradient(rgba(0,0,0,0.50),rgba(0,0,0,0.50));
+    }
+
+    #heading h1{
+        font-size: 30px;
+    }
+    
+    #heading p{
+        font-size: 17px;
+    }
+    #btn{
+        display: block;
+        width: 45px;
+        height: 25px;
+       }
+
+       #p_close_menu{
+        display: block;
+        position: absolute;
+        top: 3%;
+        left:2%;
+        cursor: pointer;
+        font-size: 20px;
+        transition: 0.5s;
+        background: #fff;
+        width: 40px;
+        padding: 7px;
+        text-align: center;
+        border-radius: 20%;
+    }
+    #p_close_menu:hover{
+        text-shadow:2px 2px 2px maroon;
+    }
+    #about_container h1{
+        padding-top: 80px;
+        font-size: 25px;
+        color: red;
+    }
+    
+    #about_container h3{
+        font-size: 20px;
+    }
+    
+    #about_container p{
+        font-size: 20px;
+    }
+    #ads{
+        width: 95%;
+    }
+    #graphics{
+        width: 95%;
+    }
+
+    #teamMemberImg1 h3{
+        position: absolute;
+        top: 23%;
+        left: 25%;
+    }
+    #designation{
+        position: absolute;
+        top: 28%;
+        left: 25%;
+        font-size: 13px;
+    }
+    
+    #teamMemberImg1, h3 p{
+        padding: 50px 5px;
+        color: #fff;
+        font-weight: bolder;
+        line-height: 25px;
+        text-align: left;
+        font-size: 17px;
+    }
+
+    #teamMemberImg2 h3{
+        position: absolute;
+        top: 23%;
+        left: 25%;
+    }
+    #teamMemberImg2, h3 p{
+        padding: 50px 5px;
+        color: #fff;
+        font-weight: bolder;
+        line-height: 25px;
+        text-align: left;
+        font-size: 17px;
+    }
+}
+
+/* -----[ @media properties of viewport of max-width= 740px ]---- */
+
+@media all and (max-width:800px) {
+    #ads{
+        width: 95%;
+    }
+    #graphics{
+        width: 95%;
+    }
+    #about_container p{
+        font-size: 17px;
+    }
+
+    #teamHeading h3{
+        font-size: 17px;
+    }
+
+    #teamMembers, #teamMembers2{
+        position: relative;
+        margin-top: 40px;
+        width: 95%;
+        
+    }
+
+    #teamMemberImg1, h3 p{
+        padding: 40px 5px;
+        line-height: 20px;
+        font-size: 15px;
+        text-align: left;
+    }
+    #teamMemberImg1, h3{
+        font-size: 15px;
+    }
+    #teamMemberImg2, h3 p{
+        line-height: 20px;
+        font-size: 15px;
+        text-align: left;
+        padding: 40px 5px;
+    }
+    #teamMemberImg2, h3{
+        font-size: 15px;
+    }
+    #adsGraphics{
+        width: 95%;
+
+    }
+    #flexBoxsContainer{
+        padding: 10px;
+    }
+}
+
+
+/* -----[ @media properties of viewport of max-width= 570px ]---- */
+
+
+@media all and (max-width:570px){
+    #heading h1{
+        font-size: 20px;
+    }
+    
+    #heading p{
+        font-size: 15px;
+    }
+
+    /* -----[ @media properties of contacts section]---- */
+    .terms{
+        font-size: 17px;
+    }
+    .terms ul li a{
+        font-size: 15px;
+    }
+    .contact{
+        font-size: 17px;
+    }
+    .contact ul li a{
+        font-size: 15px;
+    }
+    .social_media{
+        font-size: 17px;
+    }
+    .social_media ul li a{
+        font-size: 15px;
+    }
+    .back_to_top ul li a{
+        font-size: 17px;
+    }
+    .footer{
+        font-size: 15px;
+    }
+
+    #ads{
+        width: 99%;
+    }
+    #graphics{
+        width: 99%;
+    }
+}
+
+@media all and (max-width:440px){
+    #heading h1{
+        font-size: 17px;
+    }
+    
+    #heading p{
+        font-size: 14px;
+    }
+    #teamMembers, #teamMembers2{
+        height: 180px;
+        margin-bottom: -10px;
+    }
+
+    #teamMemberImg1 img{
+        width: 50px;
+        height: 50px;
+    }
+    #teamMemberImg2 img{
+        width: 50px;
+        height: 50px;
+    }
+    #teamMemberImg1 h3{
+        position: absolute;
+        top: 15%;
+        left: 25%;
+        font-size: 12px;
+    }
+    #designation{
+        position: absolute;
+        top: 23%;
+        left: 25%;
+        font-size: 12px;
+    }
+    
+    #teamMemberImg1, h3 p{
+        color: #fff;
+        font-weight: bolder;
+        line-height: 17px;
+        text-align: left;
+        font-size: 13px;
+        margin-top: 5px;
+    }
+
+    #teamMemberImg2 h3{
+        position: absolute;
+        top: 17%;
+        left: 25%;
+        font-size: 12px;
+    }
+    #teamMemberImg2, h3 p{
+        margin-top: 0px;
+        color: #fff;
+        font-weight: bolder;
+        line-height: 17px;
+        text-align: left;
+        font-size: 13px;
+    }
+}
